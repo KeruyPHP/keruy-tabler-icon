@@ -1,0 +1,14 @@
+{
+  "name": "keruyphp/keruy-tabler-icon",
+  "description": "Inline Tabler SVG icons with IDE autocompletion.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "KeruyPHP\\KeruyTablerIcon\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.3"
+  }
+}
