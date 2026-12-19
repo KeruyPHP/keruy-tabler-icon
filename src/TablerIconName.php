@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyTablerIcon;
 
 /**
- * Generated from @tabler/icons-sprite 3.59.0 by tools/generate-tabler-icons.php.
+ * Generated from @tabler/icons-sprite 3.60.0 by tools/generate-tabler-icons.php.
  * Source: https://github.com/tabler/tabler-icons (MIT).
  */
 enum TablerIconName: string
@@ -1827,6 +1827,7 @@ enum TablerIconName: string
     case OutlineBarbell = 'tabler-barbell';
     case OutlineBarbellOff = 'tabler-barbell-off';
     case OutlineBarcode = 'tabler-barcode';
+    case OutlineBarcodeBars = 'tabler-barcode-bars';
     case OutlineBarcodeOff = 'tabler-barcode-off';
     case OutlineBarrel = 'tabler-barrel';
     case OutlineBarrelOff = 'tabler-barrel-off';
@@ -1966,6 +1967,7 @@ enum TablerIconName: string
     case OutlineBongOff = 'tabler-bong-off';
     case OutlineBook = 'tabler-book';
     case OutlineBook2 = 'tabler-book-2';
+    case OutlineBookAi = 'tabler-book-ai';
     case OutlineBookClone = 'tabler-book-clone';
     case OutlineBookDownload = 'tabler-book-download';
     case OutlineBookOff = 'tabler-book-off';
@@ -2587,6 +2589,7 @@ enum TablerIconName: string
     case OutlineCalculator = 'tabler-calculator';
     case OutlineCalculatorOff = 'tabler-calculator-off';
     case OutlineCalendar = 'tabler-calendar';
+    case OutlineCalendarAi = 'tabler-calendar-ai';
     case OutlineCalendarBolt = 'tabler-calendar-bolt';
     case OutlineCalendarCancel = 'tabler-calendar-cancel';
     case OutlineCalendarCheck = 'tabler-calendar-check';
@@ -3416,6 +3419,7 @@ enum TablerIconName: string
     case OutlineDashboard = 'tabler-dashboard';
     case OutlineDashboardOff = 'tabler-dashboard-off';
     case OutlineDatabase = 'tabler-database';
+    case OutlineDatabaseAi = 'tabler-database-ai';
     case OutlineDatabaseBolt = 'tabler-database-bolt';
     case OutlineDatabaseCancel = 'tabler-database-cancel';
     case OutlineDatabaseCheck = 'tabler-database-check';
@@ -3859,6 +3863,7 @@ enum TablerIconName: string
     case OutlineEyeDown = 'tabler-eye-down';
     case OutlineEyeEdit = 'tabler-eye-edit';
     case OutlineEyeExclamation = 'tabler-eye-exclamation';
+    case OutlineEyeFile = 'tabler-eye-file';
     case OutlineEyeFlame = 'tabler-eye-flame';
     case OutlineEyeHeart = 'tabler-eye-heart';
     case OutlineEyeKey = 'tabler-eye-key';
@@ -3919,6 +3924,7 @@ enum TablerIconName: string
     case OutlineFileEuro = 'tabler-file-euro';
     case OutlineFileExcel = 'tabler-file-excel';
     case OutlineFileExport = 'tabler-file-export';
+    case OutlineFileEye = 'tabler-file-eye';
     case OutlineFileFunction = 'tabler-file-function';
     case OutlineFileHorizontal = 'tabler-file-horizontal';
     case OutlineFileImport = 'tabler-file-import';
@@ -4771,6 +4777,7 @@ enum TablerIconName: string
     case OutlineLinkUp = 'tabler-link-up';
     case OutlineLinkX = 'tabler-link-x';
     case OutlineList = 'tabler-list';
+    case OutlineListAi = 'tabler-list-ai';
     case OutlineListCheck = 'tabler-list-check';
     case OutlineListDetails = 'tabler-list-details';
     case OutlineListLetters = 'tabler-list-letters';
@@ -5240,9 +5247,11 @@ enum TablerIconName: string
     case OutlineMultiplier15x = 'tabler-multiplier-1-5x';
     case OutlineMultiplier1x = 'tabler-multiplier-1x';
     case OutlineMultiplier2x = 'tabler-multiplier-2x';
+    case OutlineMuscleBicep = 'tabler-muscle-bicep';
     case OutlineMushroom = 'tabler-mushroom';
     case OutlineMushroomOff = 'tabler-mushroom-off';
     case OutlineMusic = 'tabler-music';
+    case OutlineMusicAi = 'tabler-music-ai';
     case OutlineMusicBolt = 'tabler-music-bolt';
     case OutlineMusicCancel = 'tabler-music-cancel';
     case OutlineMusicCheck = 'tabler-music-check';
@@ -5318,6 +5327,7 @@ enum TablerIconName: string
     case OutlineNotebook = 'tabler-notebook';
     case OutlineNotebookOff = 'tabler-notebook-off';
     case OutlineNotes = 'tabler-notes';
+    case OutlineNotesAi = 'tabler-notes-ai';
     case OutlineNotesOff = 'tabler-notes-off';
     case OutlineNotification = 'tabler-notification';
     case OutlineNotificationOff = 'tabler-notification-off';
@@ -5795,6 +5805,7 @@ enum TablerIconName: string
     case OutlinePyramid = 'tabler-pyramid';
     case OutlinePyramidOff = 'tabler-pyramid-off';
     case OutlinePyramidPlus = 'tabler-pyramid-plus';
+    case OutlineQrCodeFrame = 'tabler-qr-code-frame';
     case OutlineQrcode = 'tabler-qrcode';
     case OutlineQrcodeOff = 'tabler-qrcode-off';
     case OutlineQuestionMark = 'tabler-question-mark';
@@ -5904,6 +5915,7 @@ enum TablerIconName: string
     case OutlineRoadOff = 'tabler-road-off';
     case OutlineRoadSign = 'tabler-road-sign';
     case OutlineRobot = 'tabler-robot';
+    case OutlineRobotAi = 'tabler-robot-ai';
     case OutlineRobotFace = 'tabler-robot-face';
     case OutlineRobotOff = 'tabler-robot-off';
     case OutlineRobotUser = 'tabler-robot-user';
@@ -6032,6 +6044,7 @@ enum TablerIconName: string
     case OutlineSelect = 'tabler-select';
     case OutlineSelectAll = 'tabler-select-all';
     case OutlineSelector = 'tabler-selector';
+    case OutlineSelectorOff = 'tabler-selector-off';
     case OutlineSelfHosting = 'tabler-self-hosting';
     case OutlineSemiTrailer = 'tabler-semi-trailer';
     case OutlineSend = 'tabler-send';
@@ -6516,6 +6529,7 @@ enum TablerIconName: string
     case OutlineSwords = 'tabler-swords';
     case OutlineTabClose = 'tabler-tab-close';
     case OutlineTable = 'tabler-table';
+    case OutlineTableAi = 'tabler-table-ai';
     case OutlineTableAlias = 'tabler-table-alias';
     case OutlineTableBolt = 'tabler-table-bolt';
     case OutlineTableCancel = 'tabler-table-cancel';
@@ -6606,6 +6620,7 @@ enum TablerIconName: string
     case OutlineTentPin = 'tabler-tent-pin';
     case OutlineTerminal = 'tabler-terminal';
     case OutlineTerminal2 = 'tabler-terminal-2';
+    case OutlineTerminalAi = 'tabler-terminal-ai';
     case OutlineTestPipe = 'tabler-test-pipe';
     case OutlineTestPipe2 = 'tabler-test-pipe-2';
     case OutlineTestPipeOff = 'tabler-test-pipe-off';
@@ -6799,6 +6814,7 @@ enum TablerIconName: string
     case OutlineUrgent = 'tabler-urgent';
     case OutlineUsb = 'tabler-usb';
     case OutlineUser = 'tabler-user';
+    case OutlineUserAi = 'tabler-user-ai';
     case OutlineUserBitcoin = 'tabler-user-bitcoin';
     case OutlineUserBolt = 'tabler-user-bolt';
     case OutlineUserCancel = 'tabler-user-cancel';
@@ -6833,6 +6849,7 @@ enum TablerIconName: string
     case OutlineUserUp = 'tabler-user-up';
     case OutlineUserX = 'tabler-user-x';
     case OutlineUsers = 'tabler-users';
+    case OutlineUsersAi = 'tabler-users-ai';
     case OutlineUsersBolt = 'tabler-users-bolt';
     case OutlineUsersCancel = 'tabler-users-cancel';
     case OutlineUsersCheck = 'tabler-users-check';
@@ -6988,6 +7005,7 @@ enum TablerIconName: string
     case OutlineWoman = 'tabler-woman';
     case OutlineWood = 'tabler-wood';
     case OutlineWorld = 'tabler-world';
+    case OutlineWorldAi = 'tabler-world-ai';
     case OutlineWorldBolt = 'tabler-world-bolt';
     case OutlineWorldCancel = 'tabler-world-cancel';
     case OutlineWorldCheck = 'tabler-world-check';
