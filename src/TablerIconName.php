@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyTablerIcon;
 
 /**
- * Generated from @tabler/icons-sprite 3.60.0 by tools/generate-tabler-icons.php.
+ * Generated from @tabler/icons-sprite 3.61.0 by tools/generate-tabler-icons.php.
  * Source: https://github.com/tabler/tabler-icons (MIT).
  */
 enum TablerIconName: string
@@ -2505,6 +2505,7 @@ enum TablerIconName: string
     case OutlineBrowserX = 'tabler-browser-x';
     case OutlineBrush = 'tabler-brush';
     case OutlineBrushOff = 'tabler-brush-off';
+    case OutlineBrushPaint = 'tabler-brush-paint';
     case OutlineBubble = 'tabler-bubble';
     case OutlineBubbleMinus = 'tabler-bubble-minus';
     case OutlineBubblePlus = 'tabler-bubble-plus';
@@ -3306,6 +3307,7 @@ enum TablerIconName: string
     case OutlineCreditCardOff = 'tabler-credit-card-off';
     case OutlineCreditCardPay = 'tabler-credit-card-pay';
     case OutlineCreditCardRefund = 'tabler-credit-card-refund';
+    case OutlineCreditcardNumbers = 'tabler-creditcard-numbers';
     case OutlineCredits = 'tabler-credits';
     case OutlineCricket = 'tabler-cricket';
     case OutlineCrop = 'tabler-crop';
@@ -4792,7 +4794,9 @@ enum TablerIconName: string
     case OutlineLoader2 = 'tabler-loader-2';
     case OutlineLoader3 = 'tabler-loader-3';
     case OutlineLoader4 = 'tabler-loader-4';
+    case OutlineLoaderDense = 'tabler-loader-dense';
     case OutlineLoaderQuarter = 'tabler-loader-quarter';
+    case OutlineLoaderSlow = 'tabler-loader-slow';
     case OutlineLocation = 'tabler-location';
     case OutlineLocationBolt = 'tabler-location-bolt';
     case OutlineLocationBroken = 'tabler-location-broken';
@@ -5228,8 +5232,16 @@ enum TablerIconName: string
     case OutlineMoodXd = 'tabler-mood-xd';
     case OutlineMoon = 'tabler-moon';
     case OutlineMoon2 = 'tabler-moon-2';
+    case OutlineMoonFirstQuarter = 'tabler-moon-first-quarter';
+    case OutlineMoonFull = 'tabler-moon-full';
+    case OutlineMoonLastQuarter = 'tabler-moon-last-quarter';
+    case OutlineMoonNew = 'tabler-moon-new';
     case OutlineMoonOff = 'tabler-moon-off';
     case OutlineMoonStars = 'tabler-moon-stars';
+    case OutlineMoonWaningCrescent = 'tabler-moon-waning-crescent';
+    case OutlineMoonWaningGibbous = 'tabler-moon-waning-gibbous';
+    case OutlineMoonWaxingCrescent = 'tabler-moon-waxing-crescent';
+    case OutlineMoonWaxingGibbous = 'tabler-moon-waxing-gibbous';
     case OutlineMoped = 'tabler-moped';
     case OutlineMosque = 'tabler-mosque';
     case OutlineMotorbike = 'tabler-motorbike';
@@ -5580,6 +5592,7 @@ enum TablerIconName: string
     case OutlinePercentage80 = 'tabler-percentage-80';
     case OutlinePercentage90 = 'tabler-percentage-90';
     case OutlinePerfume = 'tabler-perfume';
+    case OutlinePersonMindBody = 'tabler-person-mind-body';
     case OutlinePerspective = 'tabler-perspective';
     case OutlinePerspectiveOff = 'tabler-perspective-off';
     case OutlinePhone = 'tabler-phone';
@@ -6467,6 +6480,7 @@ enum TablerIconName: string
     case OutlineStar = 'tabler-star';
     case OutlineStarHalf = 'tabler-star-half';
     case OutlineStarOff = 'tabler-star-off';
+    case OutlineStarburst = 'tabler-starburst';
     case OutlineStars = 'tabler-stars';
     case OutlineStarsOff = 'tabler-stars-off';
     case OutlineStatusChange = 'tabler-status-change';
@@ -6754,6 +6768,10 @@ enum TablerIconName: string
     case OutlineTrash = 'tabler-trash';
     case OutlineTrashOff = 'tabler-trash-off';
     case OutlineTrashX = 'tabler-trash-x';
+    case OutlineTrayArrowDown = 'tabler-tray-arrow-down';
+    case OutlineTrayArrowUp = 'tabler-tray-arrow-up';
+    case OutlineTrayEmpty = 'tabler-tray-empty';
+    case OutlineTrayFilled = 'tabler-tray-filled';
     case OutlineTreadmill = 'tabler-treadmill';
     case OutlineTreasureChest = 'tabler-treasure-chest';
     case OutlineTree = 'tabler-tree';
