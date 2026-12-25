@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyTablerIcon;
 
 /**
- * Generated from @tabler/icons-sprite 3.61.0 by tools/generate-tabler-icons.php.
+ * Generated from @tabler/icons-sprite 3.62.0 by tools/generate-tabler-icons.php.
  * Source: https://github.com/tabler/tabler-icons (MIT).
  */
 enum TablerIconName: string
@@ -756,6 +756,9 @@ enum TablerIconName: string
     case FilledJewishStar = 'tabler-filled-jewish-star';
     case FilledKey = 'tabler-filled-key';
     case FilledKeyboard = 'tabler-filled-keyboard';
+    case FilledKeyboardBackspace = 'tabler-filled-keyboard-backspace';
+    case FilledKeyboardCapsLock = 'tabler-filled-keyboard-caps-lock';
+    case FilledKeyboardShift = 'tabler-filled-keyboard-shift';
     case FilledKeyframe = 'tabler-filled-keyframe';
     case FilledKeyframeAlignCenter = 'tabler-filled-keyframe-align-center';
     case FilledKeyframeAlignHorizontal = 'tabler-filled-keyframe-align-horizontal';
@@ -2786,8 +2789,12 @@ enum TablerIconName: string
     case OutlineChartArrows = 'tabler-chart-arrows';
     case OutlineChartArrowsVertical = 'tabler-chart-arrows-vertical';
     case OutlineChartBar = 'tabler-chart-bar';
+    case OutlineChartBarAscending = 'tabler-chart-bar-ascending';
+    case OutlineChartBarDescending = 'tabler-chart-bar-descending';
     case OutlineChartBarOff = 'tabler-chart-bar-off';
     case OutlineChartBarPopular = 'tabler-chart-bar-popular';
+    case OutlineChartBarXAxis = 'tabler-chart-bar-x-axis';
+    case OutlineChartBarYAxis = 'tabler-chart-bar-y-axis';
     case OutlineChartBubble = 'tabler-chart-bubble';
     case OutlineChartCandle = 'tabler-chart-candle';
     case OutlineChartCircles = 'tabler-chart-circles';
@@ -2807,6 +2814,7 @@ enum TablerIconName: string
     case OutlineChartHistogram = 'tabler-chart-histogram';
     case OutlineChartInfographic = 'tabler-chart-infographic';
     case OutlineChartLine = 'tabler-chart-line';
+    case OutlineChartLineDots = 'tabler-chart-line-dots';
     case OutlineChartPie = 'tabler-chart-pie';
     case OutlineChartPie2 = 'tabler-chart-pie-2';
     case OutlineChartPie3 = 'tabler-chart-pie-3';
@@ -2818,6 +2826,9 @@ enum TablerIconName: string
     case OutlineChartScatter = 'tabler-chart-scatter';
     case OutlineChartScatter3d = 'tabler-chart-scatter-3d';
     case OutlineChartTreemap = 'tabler-chart-treemap';
+    case OutlineChartTrendDown = 'tabler-chart-trend-down';
+    case OutlineChartTrendFlat = 'tabler-chart-trend-flat';
+    case OutlineChartTrendUp = 'tabler-chart-trend-up';
     case OutlineCheck = 'tabler-check';
     case OutlineCheckbox = 'tabler-checkbox';
     case OutlineChecklist = 'tabler-checklist';
@@ -3094,6 +3105,7 @@ enum TablerIconName: string
     case OutlineClick = 'tabler-click';
     case OutlineCliffJumping = 'tabler-cliff-jumping';
     case OutlineClipboard = 'tabler-clipboard';
+    case OutlineClipboardChartLine = 'tabler-clipboard-chart-line';
     case OutlineClipboardCheck = 'tabler-clipboard-check';
     case OutlineClipboardCopy = 'tabler-clipboard-copy';
     case OutlineClipboardData = 'tabler-clipboard-data';
@@ -3321,6 +3333,7 @@ enum TablerIconName: string
     case OutlineCross = 'tabler-cross';
     case OutlineCrossOff = 'tabler-cross-off';
     case OutlineCrosshair = 'tabler-crosshair';
+    case OutlineCrosshairCircle = 'tabler-crosshair-circle';
     case OutlineCrown = 'tabler-crown';
     case OutlineCrownOff = 'tabler-crown-off';
     case OutlineCrutches = 'tabler-crutches';
@@ -3330,6 +3343,7 @@ enum TablerIconName: string
     case OutlineCube = 'tabler-cube';
     case OutlineCube3dSphere = 'tabler-cube-3d-sphere';
     case OutlineCube3dSphereOff = 'tabler-cube-3d-sphere-off';
+    case OutlineCubeGlass = 'tabler-cube-glass';
     case OutlineCubeOff = 'tabler-cube-off';
     case OutlineCubePlus = 'tabler-cube-plus';
     case OutlineCubeSend = 'tabler-cube-send';
@@ -3410,6 +3424,7 @@ enum TablerIconName: string
     case OutlineCurrencyYuan = 'tabler-currency-yuan';
     case OutlineCurrencyZcash = 'tabler-currency-zcash';
     case OutlineCurrencyZloty = 'tabler-currency-zloty';
+    case OutlineCurrentDirect = 'tabler-current-direct';
     case OutlineCurrentLocation = 'tabler-current-location';
     case OutlineCurrentLocationOff = 'tabler-current-location-off';
     case OutlineCursorOff = 'tabler-cursor-off';
@@ -4597,8 +4612,19 @@ enum TablerIconName: string
     case OutlineKey = 'tabler-key';
     case OutlineKeyOff = 'tabler-key-off';
     case OutlineKeyboard = 'tabler-keyboard';
+    case OutlineKeyboardAlt = 'tabler-keyboard-alt';
+    case OutlineKeyboardBackspace = 'tabler-keyboard-backspace';
+    case OutlineKeyboardBackspaceRight = 'tabler-keyboard-backspace-right';
+    case OutlineKeyboardCapsLock = 'tabler-keyboard-caps-lock';
+    case OutlineKeyboardCommand = 'tabler-keyboard-command';
+    case OutlineKeyboardCommandOff = 'tabler-keyboard-command-off';
+    case OutlineKeyboardEnter = 'tabler-keyboard-enter';
+    case OutlineKeyboardEscape = 'tabler-keyboard-escape';
     case OutlineKeyboardHide = 'tabler-keyboard-hide';
+    case OutlineKeyboardKeypadEnter = 'tabler-keyboard-keypad-enter';
     case OutlineKeyboardOff = 'tabler-keyboard-off';
+    case OutlineKeyboardOption = 'tabler-keyboard-option';
+    case OutlineKeyboardShift = 'tabler-keyboard-shift';
     case OutlineKeyboardShow = 'tabler-keyboard-show';
     case OutlineKeyframe = 'tabler-keyframe';
     case OutlineKeyframeAlignCenter = 'tabler-keyframe-align-center';
@@ -4784,6 +4810,7 @@ enum TablerIconName: string
     case OutlineListDetails = 'tabler-list-details';
     case OutlineListLetters = 'tabler-list-letters';
     case OutlineListNumbers = 'tabler-list-numbers';
+    case OutlineListNumbersIncrement = 'tabler-list-numbers-increment';
     case OutlineListSearch = 'tabler-list-search';
     case OutlineListTree = 'tabler-list-tree';
     case OutlineLivePhoto = 'tabler-live-photo';
@@ -5593,6 +5620,8 @@ enum TablerIconName: string
     case OutlinePercentage90 = 'tabler-percentage-90';
     case OutlinePerfume = 'tabler-perfume';
     case OutlinePersonMindBody = 'tabler-person-mind-body';
+    case OutlinePersonWalkArrival = 'tabler-person-walk-arrival';
+    case OutlinePersonWalkDeparture = 'tabler-person-walk-departure';
     case OutlinePerspective = 'tabler-perspective';
     case OutlinePerspectiveOff = 'tabler-perspective-off';
     case OutlinePhone = 'tabler-phone';
@@ -6014,6 +6043,7 @@ enum TablerIconName: string
     case OutlineScaleOutlineOff = 'tabler-scale-outline-off';
     case OutlineScan = 'tabler-scan';
     case OutlineScanCube = 'tabler-scan-cube';
+    case OutlineScanExclamation = 'tabler-scan-exclamation';
     case OutlineScanEye = 'tabler-scan-eye';
     case OutlineScanLetterA = 'tabler-scan-letter-a';
     case OutlineScanLetterT = 'tabler-scan-letter-t';
@@ -6992,6 +7022,10 @@ enum TablerIconName: string
     case OutlineWaveSine = 'tabler-wave-sine';
     case OutlineWaveSquare = 'tabler-wave-square';
     case OutlineWaveform = 'tabler-waveform';
+    case OutlineWaves3Down = 'tabler-waves-3-down';
+    case OutlineWaves3Left = 'tabler-waves-3-left';
+    case OutlineWaves3Right = 'tabler-waves-3-right';
+    case OutlineWaves3Up = 'tabler-waves-3-up';
     case OutlineWavesElectricity = 'tabler-waves-electricity';
     case OutlineWebhook = 'tabler-webhook';
     case OutlineWebhookOff = 'tabler-webhook-off';

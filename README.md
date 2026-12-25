@@ -1,6 +1,6 @@
 # Keruy Tabler Icon
 
-Render Tabler Icons as inline SVG in PHP. The Composer package includes the outline and filled icons from Tabler Icons 3.61.0 and a backed enum for IDE completion.
+Render Tabler Icons as inline SVG in PHP. The Composer package includes the outline and filled icons from Tabler Icons 3.62.0 and a backed enum for IDE completion.
 
 ~~~bash
 composer require keruyphp/keruy-tabler-icon
