@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace KeruyPHP\KeruyTablerIcon;
 
 /**
- * Generated from @tabler/icons-sprite 3.63.0 by tools/generate-tabler-icons.php.
+ * Generated from @tabler/icons-sprite 3.64.0 by tools/generate-tabler-icons.php.
  * Source: https://github.com/tabler/tabler-icons (MIT).
  */
 enum TablerIconName: string
@@ -3174,6 +3174,7 @@ enum TablerIconName: string
     case OutlineCloud = 'tabler-cloud';
     case OutlineCloudBitcoin = 'tabler-cloud-bitcoin';
     case OutlineCloudBolt = 'tabler-cloud-bolt';
+    case OutlineCloudBoltRain = 'tabler-cloud-bolt-rain';
     case OutlineCloudCancel = 'tabler-cloud-cancel';
     case OutlineCloudCheck = 'tabler-cloud-check';
     case OutlineCloudCode = 'tabler-cloud-code';
@@ -3183,14 +3184,19 @@ enum TablerIconName: string
     case OutlineCloudDollar = 'tabler-cloud-dollar';
     case OutlineCloudDown = 'tabler-cloud-down';
     case OutlineCloudDownload = 'tabler-cloud-download';
+    case OutlineCloudDrizzle = 'tabler-cloud-drizzle';
     case OutlineCloudExclamation = 'tabler-cloud-exclamation';
     case OutlineCloudFlame = 'tabler-cloud-flame';
     case OutlineCloudFog = 'tabler-cloud-fog';
+    case OutlineCloudHail = 'tabler-cloud-hail';
     case OutlineCloudHeart = 'tabler-cloud-heart';
     case OutlineCloudKey = 'tabler-cloud-key';
     case OutlineCloudLock = 'tabler-cloud-lock';
     case OutlineCloudLockOpen = 'tabler-cloud-lock-open';
     case OutlineCloudMinus = 'tabler-cloud-minus';
+    case OutlineCloudMoon = 'tabler-cloud-moon';
+    case OutlineCloudMoonBolt = 'tabler-cloud-moon-bolt';
+    case OutlineCloudMoonRain = 'tabler-cloud-moon-rain';
     case OutlineCloudNetwork = 'tabler-cloud-network';
     case OutlineCloudOff = 'tabler-cloud-off';
     case OutlineCloudPause = 'tabler-cloud-pause';
@@ -3198,12 +3204,18 @@ enum TablerIconName: string
     case OutlineCloudPlus = 'tabler-cloud-plus';
     case OutlineCloudQuestion = 'tabler-cloud-question';
     case OutlineCloudRain = 'tabler-cloud-rain';
+    case OutlineCloudRainHeavy = 'tabler-cloud-rain-heavy';
+    case OutlineCloudRainbow = 'tabler-cloud-rainbow';
     case OutlineCloudSearch = 'tabler-cloud-search';
     case OutlineCloudShare = 'tabler-cloud-share';
+    case OutlineCloudSleet = 'tabler-cloud-sleet';
     case OutlineCloudSnow = 'tabler-cloud-snow';
     case OutlineCloudSpark = 'tabler-cloud-spark';
     case OutlineCloudStar = 'tabler-cloud-star';
     case OutlineCloudStorm = 'tabler-cloud-storm';
+    case OutlineCloudSun = 'tabler-cloud-sun';
+    case OutlineCloudSunBolt = 'tabler-cloud-sun-bolt';
+    case OutlineCloudSunRain = 'tabler-cloud-sun-rain';
     case OutlineCloudUp = 'tabler-cloud-up';
     case OutlineCloudUpload = 'tabler-cloud-upload';
     case OutlineCloudX = 'tabler-cloud-x';
@@ -5269,16 +5281,19 @@ enum TablerIconName: string
     case OutlineMoodXd = 'tabler-mood-xd';
     case OutlineMoon = 'tabler-moon';
     case OutlineMoon2 = 'tabler-moon-2';
+    case OutlineMoonDust = 'tabler-moon-dust';
     case OutlineMoonFirstQuarter = 'tabler-moon-first-quarter';
     case OutlineMoonFull = 'tabler-moon-full';
     case OutlineMoonLastQuarter = 'tabler-moon-last-quarter';
     case OutlineMoonNew = 'tabler-moon-new';
     case OutlineMoonOff = 'tabler-moon-off';
+    case OutlineMoonPeak = 'tabler-moon-peak';
     case OutlineMoonStars = 'tabler-moon-stars';
     case OutlineMoonWaningCrescent = 'tabler-moon-waning-crescent';
     case OutlineMoonWaningGibbous = 'tabler-moon-waning-gibbous';
     case OutlineMoonWaxingCrescent = 'tabler-moon-waxing-crescent';
     case OutlineMoonWaxingGibbous = 'tabler-moon-waxing-gibbous';
+    case OutlineMoonZzz = 'tabler-moon-zzz';
     case OutlineMoonrise = 'tabler-moonrise';
     case OutlineMoonset = 'tabler-moonset';
     case OutlineMoped = 'tabler-moped';
@@ -5549,6 +5564,7 @@ enum TablerIconName: string
     case OutlinePaperclip = 'tabler-paperclip';
     case OutlineParachute = 'tabler-parachute';
     case OutlineParachuteOff = 'tabler-parachute-off';
+    case OutlineParasol = 'tabler-parasol';
     case OutlineParentheses = 'tabler-parentheses';
     case OutlineParenthesesOff = 'tabler-parentheses-off';
     case OutlineParking = 'tabler-parking';
@@ -5934,6 +5950,8 @@ enum TablerIconName: string
     case OutlineReplace = 'tabler-replace';
     case OutlineReplaceOff = 'tabler-replace-off';
     case OutlineReplaceUser = 'tabler-replace-user';
+    case OutlineReply = 'tabler-reply';
+    case OutlineReplyAll = 'tabler-reply-all';
     case OutlineReport = 'tabler-report';
     case OutlineReportAnalytics = 'tabler-report-analytics';
     case OutlineReportMedical = 'tabler-report-medical';
@@ -6559,11 +6577,14 @@ enum TablerIconName: string
     case OutlineSumOff = 'tabler-sum-off';
     case OutlineSun = 'tabler-sun';
     case OutlineSunArrowUp = 'tabler-sun-arrow-up';
+    case OutlineSunDust = 'tabler-sun-dust';
     case OutlineSunElectricity = 'tabler-sun-electricity';
     case OutlineSunHigh = 'tabler-sun-high';
     case OutlineSunLow = 'tabler-sun-low';
     case OutlineSunMoon = 'tabler-sun-moon';
     case OutlineSunOff = 'tabler-sun-off';
+    case OutlineSunRain = 'tabler-sun-rain';
+    case OutlineSunSnow = 'tabler-sun-snow';
     case OutlineSunWind = 'tabler-sun-wind';
     case OutlineSunglasses = 'tabler-sunglasses';
     case OutlineSunrise = 'tabler-sunrise';
@@ -7063,6 +7084,7 @@ enum TablerIconName: string
     case OutlineWind = 'tabler-wind';
     case OutlineWindElectricity = 'tabler-wind-electricity';
     case OutlineWindOff = 'tabler-wind-off';
+    case OutlineWindSnow = 'tabler-wind-snow';
     case OutlineWindmill = 'tabler-windmill';
     case OutlineWindmillOff = 'tabler-windmill-off';
     case OutlineWindow = 'tabler-window';
